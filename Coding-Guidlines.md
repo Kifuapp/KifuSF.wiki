@@ -25,11 +25,13 @@ extension UIStoryboardSegue {
 ```swift
 class MyClass {
 
-   // MARK: - Variables & INITs
+   // MARK: - Variables
+
+   // MARK: - Initializers
+
+   // MARK: - Methods
 
    // MARK: - Lifecycle
-
-   // MARK: - Functions
 
 }
 
