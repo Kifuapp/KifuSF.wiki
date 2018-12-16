@@ -1,7 +1,7 @@
 # Coding Style
 
 1. naming constants with `kf` as a prefix
-2. name new classes with the following as a prefix:
+~2. name new classes with the following as a prefix:~
    - views with `KFV`
    - models with `KFM`
    - view-model with `KFVM`
