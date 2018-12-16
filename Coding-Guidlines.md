@@ -23,15 +23,21 @@ extension UIStoryboardSegue {
 ```
 5. use the following in all classes larger than 50 lines of code (view [here](www.google.com) for some more details):
 ```swift
-// MARK: - VARS and INITs
-    
-    // MARK: - RETURN VALUES
-    
-    // MARK: - METHODS
-    
-    // MARK: - IBACTIONS and IBOutlets
-    
-    // MARK: - LIFE CYCLE
+class MyClass {
+
+   // MARK: - Variables
+
+   // MARK: - Lifecycle
+
+   // MARK: - Functions
+
+}
+
+// MARK: - UITableViewDataSource
+
+extension MyClass: UITableViewDataSource {
+...
+}
 ```
 6. https://github.com/raywenderlich/swift-style-guide
 
