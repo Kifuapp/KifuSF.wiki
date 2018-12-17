@@ -29,10 +29,9 @@ class MyClass {
 
    // MARK: - Initializers
 
-   // MARK: - Methods
-
    // MARK: - Lifecycle
 
+   // MARK: - Methods
 }
 
 // MARK: - UITableViewDataSource
